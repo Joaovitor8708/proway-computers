@@ -1,0 +1,27 @@
+<h2 class="cart-title">Carrinho</h2>
+@if (itensCarrinho.length > 0) {
+<div >
+    <ul>
+        <li *ngFor= "let itemCarrinho of itensCarrinho">
+            <img [src]="itemCarrinho.imagem" alt="Monitor">
+            <p>{{ itemCarrinho.descricao}}</p>
+            <p>R$ {{ itemCarrinho.preco | number: '1.2-2' }}</p>
+            <label >
+                Quantidade:
+                <input type="number" [(ngModel)]="itemCarrinho.quantidade" (change)="calcularTotal()">
+            </label>
+            <button class="remove-button" (click)="removerProdutoCarrinho(itemCarrinho.id)"><i class="fa-solid fa-xmark"></i></button>
+        </li>
+    </ul>
+    <h2 class="cart-total" >Total R$ {{ total | number: '1.2-2' }}</h2>
+    <button class="buy-button" (click)="comprar()">Comprar</button>
+</div>
+} @else {
+    <div class="empty-cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <h3>Seu carrinho está vazio</h3>
+    <p>Adicione produtos para visualizar aqui os itens escolhidos e finalizar sua compra.</p>
+    <a routerLink="/produtos">Ver produtos</a>
+</div>
+
+}

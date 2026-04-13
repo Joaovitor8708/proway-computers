@@ -1,0 +1,16 @@
+<section class="product__container">
+    <div class="product-image__container">
+        <img [src]="produto?.imagem" alt={{ produto?.nome }}>
+    </div>
+    <div class="product-description__container">
+        <h2 class="product__name">{{ produto?.descricao}}</h2>
+        <h3 class="product__price">R$ {{ produto?.preco | number: '1.2-2' }}</h3>
+        <p>Estoque Disponivel</p>
+        <label>
+            Quantidade:
+            <input type="number" [(ngModel)]="quantidade" min="1">
+        </label>
+        <p class="product__avaiability">{{ produto?.quantidadeEstoque}} unidade(s) em estoque</p>
+        <button (click)="adicionarAoCarrinho()">Adicionar ao Carrinho</button>
+    </div>
+</section>

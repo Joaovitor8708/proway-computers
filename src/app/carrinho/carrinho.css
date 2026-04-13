@@ -1,0 +1,129 @@
+.cart-title {
+    font-size: 44px;
+    color: var(--gray);
+    font-weight: 700;
+    padding: 8px 0;
+}
+
+li {
+    display: flex;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 10px 0;
+    height: 100px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+
+.remove-button {
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 20px;
+    height: 100%;
+    transition: .2s all;
+}
+
+.remove-button:hover {
+    filter: brightness(0.9);
+}
+
+.cart-total {
+    font-size: 24px;
+    color: var(--gray);
+    font-weight: 700;
+    padding: 8px 0;
+}
+
+input {
+    width: 30px;
+    text-align: center;
+}
+
+.buy-button {
+    background-color: var(--blue);
+    border: none;
+    color: white;
+    padding: 10px;
+    font-size: 22px;
+    margin-bottom: 10px;
+    transition: .3s all;
+}
+
+.buy-button:hover {
+    filter: brightness(0.9);
+}
+
+.empty-cart {
+    margin: 24px 0;
+    padding: 40px 24px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ffffff 0%, var(--light-gray-2) 100%);
+    border: 1px solid var(--light-gray);
+    box-shadow: rgba(100, 100, 111, 0.12) 0px 7px 24px 0px;
+    text-align: center;
+}
+
+.empty-cart i {
+    font-size: 52px;
+    color: var(--orange);
+    margin-bottom: 16px;
+    display: block;
+}
+
+.empty-cart h3 {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.empty-cart p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--gray);
+    max-width: 480px;
+    margin: 0 auto 24px;
+}
+
+.empty-cart a {
+    display: inline-block;
+    background-color: var(--blue);
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 14px 22px;
+    border-radius: 8px;
+    transition: .3s all;
+}
+
+.empty-cart a:hover {
+    filter: brightness(0.9);
+}
+
+@media (max-width: 768px) {
+    .empty-cart {
+        padding: 28px 16px;
+    }
+
+    .empty-cart h3 {
+        font-size: 24px;
+    }
+
+    .empty-cart p {
+        font-size: 16px;
+    }
+
+    .empty-cart a {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
