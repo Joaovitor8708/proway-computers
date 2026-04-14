@@ -1,59 +1,45 @@
-# ProjetoProWay
+# 💻 Projeto ProWay - E-commerce
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.5.
+Este projeto é uma aplicação de e-commerce Front-end desenvolvida como parte do treinamento e capacitação do programa **Start da Capgemini**. O objetivo principal foi consolidar os conhecimentos adquiridos no módulo de **Angular**, focando na criação de Single Page Applications (SPAs) modernas, componentização e roteamento.
 
-## Development server
+🔗 **[Clique aqui para acessar o projeto no ar](https://Joaovitor8708.github.io/proway-computers/)**
 
-To start a local development server, run:
+---
 
-```bash
+## 🚀 Funcionalidades
+
+O projeto simula a interface de uma loja virtual de computadores e acessórios, contando com as seguintes funcionalidades:
+
+* **Catálogo de Produtos:** Listagem dinâmica dos produtos disponíveis.
+* **Detalhes do Produto:** Página dedicada para visualizar informações específicas de um item selecionado.
+* **Barra de Pesquisa:** Filtro de produtos por nome ou descrição utilizando *Query Parameters*.
+* **Carrinho de Compras:** Adição de itens ao carrinho com cálculo de valores.
+* **Formulário de Contato:** Validação de campos em tempo real (Reactive Forms) e aplicação de máscaras de input (ngx-mask) para telefone.
+* **Página 404:** Roteamento de fallback para links não encontrados (Not Found).
+
+## 🛠️ Tecnologias Utilizadas
+
+Este projeto foi construído utilizando as seguintes tecnologias e boas práticas:
+
+* **[Angular 17+](https://angular.dev/):** Framework principal, utilizando o padrão moderno de *Standalone Components* (sem `ngModules`).
+* **[TypeScript](https://www.typescriptlang.org/):** Tipagem estática para maior segurança e previsibilidade do código.
+* **[HTML5 & CSS3]:** Estruturação e estilização da interface.
+* **[Ngx-Mask]:** Biblioteca para formatação de dados em formulários.
+* **Angular Router:** Gerenciamento de rotas e navegação entre páginas sem recarregar o navegador.
+* **GitHub Pages / Angular-CLI-GHPages:** Ferramenta para deploy automatizado e hospedagem gratuita.
+
+## 📥 Como rodar este projeto localmente
+
+Caso queira baixar e rodar este projeto na sua máquina, siga os passos abaixo:
+
+1. Certifique-se de ter o **Node.js** e o **Angular CLI** instalados.
+2. Clone este repositório:
+   ```bash
+   git clone [https://github.com/Joaovitor8708/proway-computers.git](https://github.com/Joaovitor8708/proway-computers.git)
+3. Entre na pasta do projeto:
+cd proway-computers
+4. Instale as dependências:
+npm install
+5. Inicie o servidor de desenvolvimento:
 ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+6. Acesse no seu navegador: http://localhost:4200/
