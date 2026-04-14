@@ -37,9 +37,12 @@ Caso queira baixar e rodar este projeto na sua máquina, siga os passos abaixo:
    ```bash
    git clone [https://github.com/Joaovitor8708/proway-computers.git](https://github.com/Joaovitor8708/proway-computers.git)
 3. Entre na pasta do projeto:
-cd proway-computers
+   ```bash
+    cd proway-computers
 4. Instale as dependências:
-npm install
+   ```bash
+    npm install
 5. Inicie o servidor de desenvolvimento:
-ng serve
+    ```bash
+    ng serve
 6. Acesse no seu navegador: http://localhost:4200/
